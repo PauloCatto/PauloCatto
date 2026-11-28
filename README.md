@@ -145,7 +145,11 @@ Language exchange platform concept focused on connecting people around the world
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PauloCatto/PauloCatto/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PauloCatto/PauloCatto/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PauloCatto/PauloCatto/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/PauloCatto/PauloCatto/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+  </picture>
 </p>
 
 ---
